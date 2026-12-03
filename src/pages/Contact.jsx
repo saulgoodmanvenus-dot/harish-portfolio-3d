@@ -34,7 +34,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">📧</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Email</h4>
-                    <p>harsh.shk.sl@gmail.com</p>
+                    <p><a href="mailto:harsh.shk.sl@gmail.com">harsh.shk.sl@gmail.com</a></p>
                   </div>
                 </div>
 
@@ -42,7 +42,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">📞</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Phone</h4>
-                    <p>8667219624</p>
+                    <p><a href="tel:+918825521685">+91 8825521685</a></p>
                   </div>
                 </div>
 
@@ -50,7 +50,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">📍</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Location</h4>
-                    <p>India</p>
+                    <p>India (Ready to Relocate to Dubai, UAE)</p>
                   </div>
                 </div>
 
@@ -58,7 +58,7 @@ export default function Contact() {
                   <div className="contact-detail-icon">💼</div>
                   <div className="contact-detail-text" style={{ textAlign: 'left' }}>
                     <h4>Current Role</h4>
-                    <p>VR Designer | XR Lead at Marlion Technologies</p>
+                    <p>Lead 3D &amp; Technical Artist at Quexi Technologies</p>
                   </div>
                 </div>
               </div>

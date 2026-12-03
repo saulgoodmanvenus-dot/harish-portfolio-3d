@@ -1,31 +1,32 @@
 import RevealOnScroll from '../components/RevealOnScroll';
 import LazyImage from '../components/LazyImage';
+import SocialImpactSection from '../components/SocialImpactSection';
 
 export default function About() {
   const skills = [
     {
-      title: 'Engines & Cinematics',
-      description: 'Unity (URP/HDRP, XR Toolkit, Timeline), Unreal Engine 5 (Blueprints, Sequencer, Nanite, Lumen, Path-traced Rendering), Cinematic VFX & Motion Dynamics',
+      title: 'Game Engines',
+      description: 'Unity (URP/HDRP, XR Toolkit, Timeline), Unreal Engine 5 (Blueprints, Sequencer, Nanite, Lumen)',
     },
     {
-      title: '3D Pipeline & Modeling',
-      description: '3ds Max, Blender, AutoCAD, Floor Plan Modeling, Archviz, Digital Twins, Real-time Walkthroughs, Interior Design',
+      title: '3D Art Pipeline',
+      description: 'Blender, 3ds Max, Maya, ZBrush, Substance Painter, Photoshop, Retopology, Modular Environments, PBR Workflows',
     },
     {
-      title: 'Texturing & Materials',
-      description: 'Substance Painter, Custom PBR Materials, Procedural Shaders, Texture Atlasing, UV Packing, Decals & Surface Detailing',
+      title: 'Shaders & Materials',
+      description: 'Shader Graph (Unity), Material Editor (UE5), Substance Designer, Procedural Materials, Texture Atlasing, UV Packing, Texture Baking',
     },
     {
-      title: 'Character Workflow',
-      description: 'MetaHuman, Character Creator 4, iClone 8, Meta Tailor, Skin Weighting, Custom Clothing & Ornaments, Character Animation',
+      title: 'Character & Animation',
+      description: 'MetaHuman, CC5, Mixamo, Marvelous Designer, Skeletal Animation, Skin Weighting, Facial Animation, Lip-sync',
     },
     {
-      title: 'Performance & Optimization',
-      description: 'LOD Management, Draw-call Mitigation, Poly-count Optimization, Baked Lighting, Light Probes, GPU Profiling, Standalone VR Deployment',
+      title: 'Scripting & Tools',
+      description: 'C# (OOP, state machines, gameplay), Python (tooling), ComfyUI (Flux / SD / ControlNet), MCP (Unity · UE5 · Blender), Meshy, Node.js, Custom Pipeline Tools',
     },
     {
-      title: 'Tools & Pipeline',
-      description: 'OpenXR, XR Interaction Toolkit, Oculus Quest, HTC Vive, Mixed Reality, C# Scripting, Node.js, Cloud Telemetry, Meshy, Git',
+      title: 'Optimization & Profiling',
+      description: 'Draw Call Reduction, LOD Management, Occlusion Culling, Memory Profiling, GPU Profiling, Performance Budgeting',
     },
   ];
 
@@ -52,15 +53,15 @@ export default function About() {
           <RevealOnScroll>
             <div className="about-details" style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
               <h2>Harish Kumar</h2>
-              <p className="role">3D Environment Artist | World Designer</p>
+              <p className="role">3D Game Artist</p>
               <p>
-                3D Environment Artist & World Designer with 4+ years of experience building immersive real-time environments entirely from scratch — from 17th-century temple recreations to full-scale Bangalore city streets spanning 5 km.
+                3D Game Artist with 4+ years of hands-on experience shipping game-ready characters, props, and interactive real-time environments in Unity (URP/HDRP) and Unreal Engine 5.
               </p>
               <p>
-                Every environment I deliver is hand-crafted: custom-modeled architecture, hand-painted PBR textures in Substance Painter, bespoke procedural shaders, and meticulously optimized scenes for real-time performance. Proven track record delivering production environments for enterprise clients including Denso and Apollo Tyres.
+                Expert in the complete game art pipeline — environment modeling, procedural materials, shader authoring, particle effects, character integration, and cinematic sequencing.
               </p>
               <p>
-                Specialized in environment design, archviz, cinematic world-building, and digital twins across Unreal Engine 5 and Unity. Published independent researcher (Springer Nature). Seeking to bring deep environment art expertise, strong design sensibility, and a hands-on craft-driven approach to a 3D Artist or Environment Design role.
+                Proven track record of optimizing for severely constrained mobile/standalone hardware. Strong C# gameplay scripting and profiling skills; experienced in bridging art and engineering teams to optimize draw calls, memory budgets, and GPU performance.
               </p>
             </div>
           </RevealOnScroll>
@@ -98,22 +99,22 @@ export default function About() {
           </RevealOnScroll>
           <RevealOnScroll>
             <div className="skill-card" style={{ maxWidth: '800px', margin: '0 auto 24px' }}>
-              <h3>Quexi Technologies — Senior 3D Artist / Environment Designer</h3>
+              <h3>Quexi Technologies — Lead 3D &amp; Technical Artist</h3>
               <p style={{ color: 'var(--accent-blue)', marginBottom: '12px', fontWeight: 600 }}>
                 April 2026 – Present
               </p>
               <p>
-                Designing and building 3D environments and asset pipelines for a VR BIM Inspection Platform on Meta Quest 3. Leading the optimization of complex Revit/BIM architectural models into performant real-time scenes, crafting custom materials and lighting setups for accurate architectural visualization.
+                Modeling and texturing game-ready environments and props in Blender and 3ds Max with PBR workflows, procedural materials, and clean UV packing. Building reusable ComfyUI/Flux/ControlNet and MCP workflows for concept, material, and blockout generation before manual retopology, while optimizing standalone Unity URP environments, animated CC4 characters, lighting, LODs, and draw-call budgets.
               </p>
             </div>
 
             <div className="skill-card" style={{ maxWidth: '800px', margin: '0 auto 24px' }}>
-              <h3>Marlion Technologies — Lead 3D Environment Artist</h3>
+              <h3>Marlion Technologies — Senior 3D Generalist</h3>
               <p style={{ color: 'var(--accent-blue)', marginBottom: '12px', fontWeight: 600 }}>
                 April 2023 – March 2026
               </p>
               <p>
-                Designed and built all 3D environments, assets, and materials from scratch for enterprise projects. Created a 5 km real-world Bangalore city environment for Denso — hand-modeling every building, road element, and prop. Built digital twin environments for Apollo Tyres' Chennai factory. Developed custom shaders, optimized LOD pipelines, and delivered production-ready scenes across Unreal Engine 5 and Unity.
+                Led the end-to-end multimedia and VR design pipeline for enterprise digital twins and immersive training environments. Designed and deployed real-scale VR car and pedestrian simulations for Denso, and an enterprise 3D onboarding digital twin for Apollo Tyres. Architected URP rendering pipelines and real-time performance optimization for standalone mobile hardware.
               </p>
             </div>
             
@@ -129,6 +130,9 @@ export default function About() {
           </RevealOnScroll>
         </div>
       </section>
+
+      {/* ===== SOCIAL IMPACT ===== */}
+      <SocialImpactSection />
     </main>
   );
 }
